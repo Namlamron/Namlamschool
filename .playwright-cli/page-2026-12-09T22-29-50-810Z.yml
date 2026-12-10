@@ -1,0 +1,115 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f2e248]:
+    - complementary "Platform navigation" [ref=f2e249]:
+      - generic [ref=f2e250]:
+        - link "NAM Network home" [ref=f2e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f2e252]:
+          - strong [ref=f2e253]: NAM Network
+          - generic [ref=f2e254]: Pitch demonstration
+      - navigation [ref=f2e255]:
+        - link "Discover" [ref=f2e256] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f2e261] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f2e266] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f2e273] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f2e279] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f2e284] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f2e292] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f2e299] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f2e303]:
+        - link "Membership" [ref=f2e304] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f2e310] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f2e317] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f2e322] [cursor=pointer]
+      - button "AC Avery Chen University student" [ref=f2e327] [cursor=pointer]:
+        - generic [ref=f2e328]: AC
+        - generic [ref=f2e329]:
+          - strong [ref=f2e330]: Avery Chen
+          - generic [ref=f2e331]: University student
+    - main [ref=f2e334]:
+      - generic [ref=f2e335]:
+        - generic [ref=f2e336]:
+          - heading "Professional profile" [level=1] [ref=f2e337]
+          - generic [ref=f2e338]: University student view
+        - generic [ref=f2e339]:
+          - button "Notifications" [ref=f2e340] [cursor=pointer]
+          - link "Explore work" [ref=f2e344] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f2e348]:
+        - strong [ref=f2e349]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f2e350]:
+        - generic [ref=f2e353]:
+          - generic [ref=f2e354]: RB
+          - generic [ref=f2e355]:
+            - generic [ref=f2e356]:
+              - heading "Rich Benz" [level=2] [ref=f2e357]
+              - generic [ref=f2e358]: Video editor · @richcuts
+            - generic [ref=f2e359]:
+              - button "Save" [ref=f2e360] [cursor=pointer]
+              - button "Collaboration inquiry" [ref=f2e363] [cursor=pointer]
+        - generic [ref=f2e366]:
+          - generic [ref=f2e367]:
+            - generic [ref=f2e368]:
+              - generic [ref=f2e369]:
+                - heading "About" [level=3] [ref=f2e370]
+                - generic [ref=f2e371]: Available
+              - paragraph [ref=f2e372]: Short-form editor focused on clean story arcs, readable captions, and retaining the creator’s own voice.
+              - generic [ref=f2e373]:
+                - generic [ref=f2e374]: Short-form editing
+                - generic [ref=f2e375]: Story pacing
+                - generic [ref=f2e376]: Captions
+            - generic [ref=f2e377]:
+              - generic [ref=f2e378]:
+                - heading "Portfolio" [level=3] [ref=f2e379]
+                - generic [ref=f2e380]: 3 replaceable presentation slots
+              - generic [ref=f2e381]:
+                - article [ref=f2e382]:
+                  - generic [ref=f2e388]:
+                    - generic [ref=f2e389]: Vertical video
+                    - heading "Monarch short-form slot 01" [level=4] [ref=f2e390]
+                    - paragraph [ref=f2e391]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f2e392]: Placeholder · no work claimed
+                - article [ref=f2e393]:
+                  - generic [ref=f2e399]:
+                    - generic [ref=f2e400]: Vertical video
+                    - heading "Monarch short-form slot 02" [level=4] [ref=f2e401]
+                    - paragraph [ref=f2e402]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f2e403]: Placeholder · no work claimed
+                - article [ref=f2e404]:
+                  - generic [ref=f2e410]:
+                    - generic [ref=f2e411]: Vertical video
+                    - heading "Monarch short-form slot 03" [level=4] [ref=f2e412]
+                    - paragraph [ref=f2e413]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f2e414]: Placeholder · no work claimed
+          - complementary [ref=f2e415]:
+            - generic [ref=f2e416]:
+              - heading "Working details" [level=3] [ref=f2e417]
+              - generic [ref=f2e418]:
+                - generic [ref=f2e419]: Experience
+                - strong [ref=f2e420]: Intermediate
+              - generic [ref=f2e421]:
+                - generic [ref=f2e422]: Arrangement
+                - strong [ref=f2e423]: One-time, Recurring, Long-term
+              - generic [ref=f2e424]:
+                - generic [ref=f2e425]: Location
+                - strong [ref=f2e426]: Remote
+            - generic [ref=f2e427]:
+              - heading "Software" [level=3] [ref=f2e428]
+              - generic [ref=f2e429]:
+                - generic [ref=f2e430]: DaVinci Resolve
+                - generic [ref=f2e431]: After Effects

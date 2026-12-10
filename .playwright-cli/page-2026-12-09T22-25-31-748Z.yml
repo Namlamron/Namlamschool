@@ -1,0 +1,107 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - generic [ref=f1e330]:
+        - menu "Switch demonstration account" [ref=f1e1164]:
+          - menuitem "MO Monarch Creator account" [ref=f1e1165] [cursor=pointer]:
+            - generic [ref=f1e1166]: MO
+            - generic [ref=f1e1167]:
+              - strong [ref=f1e1168]: Monarch
+              - text: Creator account
+          - menuitem "JL Jordan Lee Creative professional" [ref=f1e1169] [cursor=pointer]:
+            - generic [ref=f1e1170]: JL
+            - generic [ref=f1e1171]:
+              - strong [ref=f1e1172]: Jordan Lee
+              - text: Creative professional
+          - menuitem "AC Avery Chen University student" [ref=f1e1173] [cursor=pointer]:
+            - generic [ref=f1e1174]: AC
+            - generic [ref=f1e1175]:
+              - strong [ref=f1e1176]: Avery Chen
+              - text: University student
+          - menuitem "LL Lumina Labs Sponsor account" [ref=f1e1177] [cursor=pointer]:
+            - generic [ref=f1e1178]: LL
+            - generic [ref=f1e1179]:
+              - strong [ref=f1e1180]: Lumina Labs
+              - text: Sponsor account
+        - button "MO Monarch Creator account" [expanded] [active] [ref=f1e581] [cursor=pointer]:
+          - generic [ref=f1e332]: MO
+          - generic [ref=f1e333]:
+            - strong [ref=f1e334]: Monarch
+            - generic [ref=f1e335]: Creator account
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "Messages" [level=1] [ref=f1e1133]
+          - generic [ref=f1e342]: Creator account view
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e1135]:
+        - complementary [ref=f1e1136]:
+          - heading "Conversations" [level=2] [ref=f1e1137]
+          - button "RB Rich Benz Short-form workflow" [ref=f1e1138] [cursor=pointer]:
+            - generic [ref=f1e1139]: RB
+            - generic [ref=f1e1140]:
+              - strong [ref=f1e1141]: Rich Benz
+              - text: Short-form workflow
+          - button "MO Monarch Illustrative creator brief" [ref=f1e1142] [cursor=pointer]:
+            - generic [ref=f1e1143]: MO
+            - generic [ref=f1e1144]:
+              - strong [ref=f1e1145]: Monarch
+              - text: Illustrative creator brief
+        - generic [ref=f1e1146]:
+          - generic [ref=f1e1147]:
+            - generic [ref=f1e1148]: RB
+            - generic [ref=f1e1149]:
+              - strong [ref=f1e1150]: Rich Benz
+              - generic [ref=f1e1151]: Collaboration inquiry · demo conversation
+          - generic [ref=f1e1152]:
+            - generic [ref=f1e1153]:
+              - text: Hi! I would be glad to talk through the short-form workflow and what a test package could look like.
+              - time [ref=f1e1154]: 10:24 AM
+            - generic [ref=f1e1155]:
+              - text: Hi Rich — I’m putting together a recurring short-form workflow and liked the emphasis on preserving a creator’s voice. Are you open to discussing a paid test package?
+              - time [ref=f1e1156]: Now
+          - generic [ref=f1e1157]:
+            - textbox "New message" [ref=f1e1158]:
+              - /placeholder: Write a project message…
+            - button "Send" [ref=f1e1159] [cursor=pointer]

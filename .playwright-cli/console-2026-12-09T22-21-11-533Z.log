@@ -1,0 +1,64 @@
+[    1675ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:22163
+[    1907ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:1
+[   21230ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:22163
+[  472082ms] [ERROR] %s must not return anything besides a function, which is used for clean-up.%s useEffect 
+
+It looks like you wrote useEffect(async () => ...) or returned a Promise. Instead, write the async function inside your effect and call it immediately:
+
+useEffect(() => {
+  async function fetchData() {
+    // You can await here
+    const response = await MyAPI.getData(someId);
+    // ...
+  }
+  fetchData();
+}, [someId]); // Or [] if effect doesn't need props or state
+
+Learn more about data fetching with Hooks: https://react.dev/link/hooks-data-fetching @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9783
+[  472088ms] [ERROR] %s must not return anything besides a function, which is used for clean-up.%s useEffect 
+
+It looks like you wrote useEffect(async () => ...) or returned a Promise. Instead, write the async function inside your effect and call it immediately:
+
+useEffect(() => {
+  async function fetchData() {
+    // You can await here
+    const response = await MyAPI.getData(someId);
+    // ...
+  }
+  fetchData();
+}, [someId]); // Or [] if effect doesn't need props or state
+
+Learn more about data fetching with Hooks: https://react.dev/link/hooks-data-fetching @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9783
+[  472090ms] TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:20321:13)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:1131:72)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9809:160)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9828:60)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:12578:13)
+    at doubleInvokeEffectsOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14466:72)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:1131:72)
+    at recursivelyTraverseAndDoubleInvokeEffectsInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14439:79)
+    at recursivelyTraverseAndDoubleInvokeEffectsInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14444:17)
+    at recursivelyTraverseAndDoubleInvokeEffectsInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14444:17)
+[  472089ms] [WARNING] %s
+
+%s
+ An error occurred in the <ScrollToTop> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:7239
+[  472091ms] TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:20321:13)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:1131:72)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9809:160)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:9828:60)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:12611:15)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:12483:15)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:12516:13)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14273:11)
+    at flushPendingEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14215:16)
+    at flushSpawnedWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:14186:46)
+[  472091ms] [WARNING] %s
+
+%s
+ An error occurred in the <ScrollToTop> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:7239
+[  500928ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=7cf08fef:22163

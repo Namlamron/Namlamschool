@@ -1,0 +1,117 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - button "MO Monarch Creator account" [ref=f1e581] [cursor=pointer]:
+        - generic [ref=f1e332]: MO
+        - generic [ref=f1e333]:
+          - strong [ref=f1e334]: Monarch
+          - generic [ref=f1e335]: Creator account
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "Professional profile" [level=1] [ref=f1e1032]
+          - generic [ref=f1e342]: Creator account view
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e1033]:
+        - generic [ref=f1e1036]:
+          - generic [ref=f1e1037]: RB
+          - generic [ref=f1e1038]:
+            - generic [ref=f1e1039]:
+              - heading "Rich Benz" [level=2] [ref=f1e1040]
+              - generic [ref=f1e1041]: Video editor · @richcuts
+            - generic [ref=f1e1042]:
+              - button "Save" [ref=f1e1043] [cursor=pointer]
+              - button "Collaboration inquiry" [ref=f1e1046] [cursor=pointer]
+        - generic [ref=f1e1049]:
+          - generic [ref=f1e1050]:
+            - generic [ref=f1e1051]:
+              - generic [ref=f1e1052]:
+                - heading "About" [level=3] [ref=f1e1053]
+                - generic [ref=f1e1054]: Available
+              - paragraph [ref=f1e1055]: Short-form editor focused on clean story arcs, readable captions, and retaining the creator’s own voice.
+              - generic [ref=f1e1056]:
+                - generic [ref=f1e1057]: Short-form editing
+                - generic [ref=f1e1058]: Story pacing
+                - generic [ref=f1e1059]: Captions
+            - generic [ref=f1e1060]:
+              - generic [ref=f1e1061]:
+                - heading "Portfolio" [level=3] [ref=f1e1062]
+                - generic [ref=f1e1063]: 3 replaceable presentation slots
+              - generic [ref=f1e1064]:
+                - article [ref=f1e1065]:
+                  - generic [ref=f1e1071]:
+                    - generic [ref=f1e1072]: Vertical video
+                    - heading "Monarch short-form slot 01" [level=4] [ref=f1e1073]
+                    - paragraph [ref=f1e1074]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f1e1075]: Placeholder · no work claimed
+                - article [ref=f1e1076]:
+                  - generic [ref=f1e1082]:
+                    - generic [ref=f1e1083]: Vertical video
+                    - heading "Monarch short-form slot 02" [level=4] [ref=f1e1084]
+                    - paragraph [ref=f1e1085]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f1e1086]: Placeholder · no work claimed
+                - article [ref=f1e1087]:
+                  - generic [ref=f1e1093]:
+                    - generic [ref=f1e1094]: Vertical video
+                    - heading "Monarch short-form slot 03" [level=4] [ref=f1e1095]
+                    - paragraph [ref=f1e1096]: Replace with an approved short-form edit and project notes.
+                    - generic [ref=f1e1097]: Placeholder · no work claimed
+          - complementary [ref=f1e1098]:
+            - generic [ref=f1e1099]:
+              - heading "Working details" [level=3] [ref=f1e1100]
+              - generic [ref=f1e1101]:
+                - generic [ref=f1e1102]: Experience
+                - strong [ref=f1e1103]: Intermediate
+              - generic [ref=f1e1104]:
+                - generic [ref=f1e1105]: Arrangement
+                - strong [ref=f1e1106]: One-time, Recurring, Long-term
+              - generic [ref=f1e1107]:
+                - generic [ref=f1e1108]: Location
+                - strong [ref=f1e1109]: Remote
+            - generic [ref=f1e1110]:
+              - heading "Software" [level=3] [ref=f1e1111]
+              - generic [ref=f1e1112]:
+                - generic [ref=f1e1113]: DaVinci Resolve
+                - generic [ref=f1e1114]: After Effects
+        - status [ref=f1e1132]: Collaboration inquiry sent

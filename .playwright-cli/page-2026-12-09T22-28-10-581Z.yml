@@ -1,0 +1,83 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - button "AC Avery Chen University student" [ref=f1e1181] [cursor=pointer]:
+        - generic [ref=f1e332]: AC
+        - generic [ref=f1e333]:
+          - strong [ref=f1e334]: Avery Chen
+          - generic [ref=f1e335]: University student
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e1639]:
+          - button "Open navigation" [active] [ref=f1e1640] [cursor=pointer]
+          - strong [ref=f1e1642]: NAM
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e1591]:
+        - generic [ref=f1e1593]:
+          - heading "Simple membership. Zero commission." [level=2] [ref=f1e1594]
+          - paragraph [ref=f1e1595]: The demonstration uses an illustrative price to explain the model. Final pricing has not been set.
+        - generic [ref=f1e1596]:
+          - generic [ref=f1e1597]:
+            - generic [ref=f1e1598]: Illustrative price
+            - strong [ref=f1e1599]: $8
+            - text: per month · example only
+            - paragraph [ref=f1e1600]: Pricing remains configurable while NAM validates access, sustainability, and student affordability.
+          - generic [ref=f1e1601]:
+            - heading "Professional network access" [level=3] [ref=f1e1602]
+            - generic [ref=f1e1603]: Discover creators and creative professionals
+            - generic [ref=f1e1608]: Publish and apply to opportunities
+            - generic [ref=f1e1613]: Build a portfolio and complete challenges
+            - generic [ref=f1e1618]: Message potential collaborators
+            - generic [ref=f1e1623]: Keep 100% of independently arranged project payments
+            - button "Preview membership" [ref=f1e1628] [cursor=pointer]
+        - generic [ref=f1e1629]:
+          - generic [ref=f1e1630]:
+            - heading "No transaction fee" [level=3] [ref=f1e1631]
+            - paragraph [ref=f1e1632]: NAM does not take a cut when collaborators pay one another.
+          - generic [ref=f1e1633]:
+            - heading "Your rate, your terms" [level=3] [ref=f1e1634]
+            - paragraph [ref=f1e1635]: People negotiate scope, rates, contracts, and payment arrangements independently.
+          - generic [ref=f1e1636]:
+            - heading "Teams, not churn" [level=3] [ref=f1e1637]
+            - paragraph [ref=f1e1638]: The product supports one-time work and long-term creative relationships.

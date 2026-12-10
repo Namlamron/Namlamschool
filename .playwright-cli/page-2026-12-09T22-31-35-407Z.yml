@@ -1,0 +1,211 @@
+- generic [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f2e248]:
+    - complementary "Platform navigation" [ref=f2e249]:
+      - generic [ref=f2e250]:
+        - link "NAM Network home" [ref=f2e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f2e252]:
+          - strong [ref=f2e253]: NAM Network
+          - generic [ref=f2e254]: Pitch demonstration
+      - navigation [ref=f2e255]:
+        - link "Discover" [ref=f2e256] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f2e261] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f2e266] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f2e273] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f2e279] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f2e284] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f2e292] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f2e299] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f2e303]:
+        - link "Membership" [ref=f2e304] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f2e310] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f2e317] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [active] [ref=f2e322] [cursor=pointer]
+      - button "JL Jordan Lee Creative professional" [ref=f2e443] [cursor=pointer]:
+        - generic [ref=f2e328]: JL
+        - generic [ref=f2e329]:
+          - strong [ref=f2e330]: Jordan Lee
+          - generic [ref=f2e331]: Creative professional
+    - main [ref=f2e334]:
+      - generic [ref=f2e335]:
+        - generic [ref=f2e336]:
+          - heading "Opportunities" [level=1] [ref=f2e444]
+          - generic [ref=f2e338]: Creative professional view
+        - generic [ref=f2e339]:
+          - button "Notifications" [ref=f2e340] [cursor=pointer]
+          - link "Explore work" [ref=f2e344] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f2e348]:
+        - strong [ref=f2e349]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f2e445]:
+        - generic [ref=f2e446]:
+          - generic [ref=f2e447]:
+            - heading "Creative opportunities" [level=2] [ref=f2e448]
+            - paragraph [ref=f2e449]: Paid projects, recurring work, team positions, student opportunities, and clearly labeled collaborations.
+          - button "Post opportunity" [ref=f2e450] [cursor=pointer]
+        - generic [ref=f2e452]:
+          - textbox "Search opportunities" [ref=f2e457]:
+            - /placeholder: Search briefs, creators, or skills
+          - combobox "Opportunity type" [ref=f2e458]:
+            - option "All" [selected]
+            - option "One-time"
+            - option "Recurring"
+            - option "Long-term"
+            - option "Internship"
+            - option "Collaboration"
+          - combobox "Compensation" [ref=f2e459]:
+            - option "All" [selected]
+            - option "Paid"
+            - option "Collaboration"
+          - generic [ref=f2e460]:
+            - checkbox "Student-friendly" [ref=f2e461]
+            - text: Student-friendly
+        - generic [ref=f2e462]: 7 opportunities
+        - generic [ref=f2e463]:
+          - article [ref=f2e609]:
+            - generic [ref=f2e610]:
+              - generic [ref=f2e611]:
+                - generic [ref=f2e612]: Paid opportunity
+                - generic [ref=f2e613]: One-time
+              - button "Save opportunity" [ref=f2e614] [cursor=pointer]
+            - heading "Demo thumbnail artist" [level=3] [ref=f2e617]
+            - generic [ref=f2e618]: Jordan Lee
+            - paragraph [ref=f2e619]: Create two thumbnail concepts for a fictional weekly series.
+            - generic [ref=f2e620]:
+              - generic [ref=f2e621]: "Illustrative fixed budget: $450"
+              - generic [ref=f2e622]: ·
+              - generic [ref=f2e623]: Remote
+              - generic [ref=f2e624]: ·
+              - generic [ref=f2e625]: Just now
+            - generic [ref=f2e626]:
+              - button "View opportunity" [ref=f2e627] [cursor=pointer]
+              - generic [ref=f2e628]: Student-friendly
+          - article [ref=f2e464]:
+            - generic [ref=f2e465]:
+              - generic [ref=f2e466]:
+                - generic [ref=f2e467]: Paid opportunity
+                - generic [ref=f2e468]: Recurring
+              - button "Save opportunity" [ref=f2e469] [cursor=pointer]
+            - heading "Short-form video editor" [level=3] [ref=f2e472]
+            - generic [ref=f2e473]: Monarch
+            - paragraph [ref=f2e474]: Shape livestream moments into focused vertical stories with readable captions and clean pacing.
+            - generic [ref=f2e475]:
+              - generic [ref=f2e476]: "Illustrative range: $250–$400 per 3-video package"
+              - generic [ref=f2e477]: ·
+              - generic [ref=f2e478]: Remote
+              - generic [ref=f2e479]: ·
+              - generic [ref=f2e480]: 2 days ago
+            - generic [ref=f2e481]:
+              - button "View opportunity" [ref=f2e482] [cursor=pointer]
+              - generic [ref=f2e483]: Student-friendly
+          - article [ref=f2e484]:
+            - generic [ref=f2e485]:
+              - generic [ref=f2e486]:
+                - generic [ref=f2e487]: Paid opportunity
+                - generic [ref=f2e488]: One-time
+              - button "Saved" [ref=f2e489] [cursor=pointer]
+            - heading "Motion designer for explainer series" [level=3] [ref=f2e492]
+            - generic [ref=f2e493]: Atlas Kim
+            - paragraph [ref=f2e494]: Create a reusable motion language for diagrams, chapter transitions, and title sequences.
+            - generic [ref=f2e495]:
+              - generic [ref=f2e496]: "Fixed project: $1,800–$2,400 illustrative range"
+              - generic [ref=f2e497]: ·
+              - generic [ref=f2e498]: Remote
+              - generic [ref=f2e499]: ·
+              - generic [ref=f2e500]: Today
+            - button "View opportunity" [ref=f2e502] [cursor=pointer]
+          - article [ref=f2e503]:
+            - generic [ref=f2e504]:
+              - generic [ref=f2e505]:
+                - generic [ref=f2e506]: Paid opportunity
+                - generic [ref=f2e507]: One-time
+              - button "Save opportunity" [ref=f2e508] [cursor=pointer]
+            - heading "Live-session cover artist" [level=3] [ref=f2e511]
+            - generic [ref=f2e512]: Cassia Live
+            - paragraph [ref=f2e513]: Develop a small set of illustrated covers for an independent live-session series.
+            - generic [ref=f2e514]:
+              - generic [ref=f2e515]: "Illustrative budget: $600 for four covers"
+              - generic [ref=f2e516]: ·
+              - generic [ref=f2e517]: Hybrid
+              - generic [ref=f2e518]: ·
+              - generic [ref=f2e519]: Yesterday
+            - generic [ref=f2e520]:
+              - button "View opportunity" [ref=f2e521] [cursor=pointer]
+              - generic [ref=f2e522]: Student-friendly
+          - article [ref=f2e523]:
+            - generic [ref=f2e524]:
+              - generic [ref=f2e525]:
+                - generic [ref=f2e526]: Paid opportunity
+                - generic [ref=f2e527]: Long-term
+              - button "Save opportunity" [ref=f2e528] [cursor=pointer]
+            - heading "Theme composer for new campaign" [level=3] [ref=f2e531]
+            - generic [ref=f2e532]: Northstar Table
+            - paragraph [ref=f2e533]: Compose a flexible opening theme and short scene motifs for a fictional actual-play season.
+            - generic [ref=f2e534]:
+              - generic [ref=f2e535]: Negotiated per cue; paid test brief
+              - generic [ref=f2e536]: ·
+              - generic [ref=f2e537]: Remote
+              - generic [ref=f2e538]: ·
+              - generic [ref=f2e539]: 4 days ago
+            - generic [ref=f2e540]:
+              - button "View opportunity" [ref=f2e541] [cursor=pointer]
+              - generic [ref=f2e542]: Student-friendly
+          - article [ref=f2e543]:
+            - generic [ref=f2e544]:
+              - generic [ref=f2e545]:
+                - generic [ref=f2e546]: Unpaid collaboration
+                - generic [ref=f2e547]: Collaboration
+              - button "Save opportunity" [ref=f2e548] [cursor=pointer]
+            - heading "Student production circle" [level=3] [ref=f2e551]
+            - generic [ref=f2e552]: Campus Creators SF
+            - paragraph [ref=f2e553]: Meet other students to trade feedback, build portfolio pieces, and form small production teams.
+            - generic [ref=f2e554]:
+              - generic [ref=f2e555]: Unpaid peer collaboration; scope and credit agreed before work begins
+              - generic [ref=f2e556]: ·
+              - generic [ref=f2e557]: Local
+              - generic [ref=f2e558]: ·
+              - generic [ref=f2e559]: This week
+            - generic [ref=f2e560]:
+              - button "View opportunity" [ref=f2e561] [cursor=pointer]
+              - generic [ref=f2e562]: Student-friendly
+          - article [ref=f2e563]:
+            - generic [ref=f2e564]:
+              - generic [ref=f2e565]:
+                - generic [ref=f2e566]: Paid opportunity
+                - generic [ref=f2e567]: Internship
+              - button "Save opportunity" [ref=f2e568] [cursor=pointer]
+            - heading "Editorial research internship" [level=3] [ref=f2e571]
+            - generic [ref=f2e572]: Atlas Kim
+            - paragraph [ref=f2e573]: Support source gathering and visual research for a fictional educational channel.
+            - generic [ref=f2e574]:
+              - generic [ref=f2e575]: "Illustrative: $22/hour, 8 hours/week"
+              - generic [ref=f2e576]: ·
+              - generic [ref=f2e577]: Remote
+              - generic [ref=f2e578]: ·
+              - generic [ref=f2e579]: 3 days ago
+            - generic [ref=f2e580]:
+              - button "View opportunity" [ref=f2e581] [cursor=pointer]
+              - generic [ref=f2e582]: Student-friendly
+    - dialog "Reset the presentation demo?" [ref=f2e630]:
+      - generic [ref=f2e631]:
+        - heading "Reset the presentation demo?" [level=2] [ref=f2e632]
+        - button "Close dialog" [ref=f2e633] [cursor=pointer]
+      - paragraph [ref=f2e637]: This restores the original account, messages, saves, applications, posts, and profile details stored in this browser.
+      - generic [ref=f2e638]:
+        - button "Keep current data" [ref=f2e639] [cursor=pointer]
+        - button "Reset demo" [ref=f2e640] [cursor=pointer]

@@ -1,0 +1,117 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [active] [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - button "AC Avery Chen University student" [ref=f1e1181] [cursor=pointer]:
+        - generic [ref=f1e332]: AC
+        - generic [ref=f1e333]:
+          - strong [ref=f1e334]: Avery Chen
+          - generic [ref=f1e335]: University student
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "Creative challenges" [level=1] [ref=f1e1378]
+          - generic [ref=f1e342]: University student view
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e1379]:
+        - generic [ref=f1e1381]:
+          - heading "Creative challenges" [level=2] [ref=f1e1382]
+          - paragraph [ref=f1e1383]: Demonstrate how you think with shared, authorized sample material—even before you have client work.
+        - generic [ref=f1e1384]: Challenge source materials are placeholders in this demo. A real submission remains the contributor’s work and cannot be published, sold, or used commercially without explicit permission and an appropriate compensation agreement.
+        - generic [ref=f1e1390]:
+          - button "All" [ref=f1e1391] [cursor=pointer]
+          - button "Standardized" [ref=f1e1392] [cursor=pointer]
+          - button "Creator-specific" [ref=f1e1393] [cursor=pointer]
+        - generic [ref=f1e1394]:
+          - article [ref=f1e1395]:
+            - generic [ref=f1e1397]:
+              - generic [ref=f1e1398]:
+                - generic [ref=f1e1399]: Standardized
+                - generic [ref=f1e1400]: 18 days left
+              - heading "Find the story in a gaming highlight" [level=3] [ref=f1e1401]
+              - generic [ref=f1e1402]: NAM Network demo · Video editing
+              - paragraph [ref=f1e1403]: Use the same fictional 90-second gameplay source to make a 20–30 second vertical story with a clear opening beat.
+              - generic [ref=f1e1404]:
+                - generic [ref=f1e1405]: 3 source files
+                - generic [ref=f1e1406]: ·
+                - generic [ref=f1e1407]: 12 demo submissions
+              - button "Open challenge" [ref=f1e1408] [cursor=pointer]
+          - article [ref=f1e1411]:
+            - generic [ref=f1e1413]:
+              - generic [ref=f1e1414]:
+                - generic [ref=f1e1415]: Standardized
+                - generic [ref=f1e1416]: 24 days left
+              - heading "One moment, three thumbnail directions" [level=3] [ref=f1e1417]
+              - generic [ref=f1e1418]: NAM Network demo · Thumbnail design
+              - paragraph [ref=f1e1419]: Create three materially different thumbnail concepts from the same fictional video brief.
+              - generic [ref=f1e1420]:
+                - generic [ref=f1e1421]: 3 source files
+                - generic [ref=f1e1422]: ·
+                - generic [ref=f1e1423]: 8 demo submissions
+              - button "Open challenge" [ref=f1e1424] [cursor=pointer]
+          - article [ref=f1e1427]:
+            - generic [ref=f1e1429]:
+              - generic [ref=f1e1430]:
+                - generic [ref=f1e1431]: Creator-specific
+                - generic [ref=f1e1432]: 10 days left
+              - heading "Monarch short-form approach" [level=3] [ref=f1e1433]
+              - generic [ref=f1e1434]: Monarch · illustrative · Video editing
+              - paragraph [ref=f1e1435]: Show how you would structure an authorized placeholder livestream moment for vertical viewing. No submitted work may be published or commercially used without the contributor’s permission and compensation agreement.
+              - generic [ref=f1e1436]:
+                - generic [ref=f1e1437]: 3 source files
+                - generic [ref=f1e1438]: ·
+                - generic [ref=f1e1439]: 4 demo submissions
+              - button "Open challenge" [ref=f1e1440] [cursor=pointer]
+          - article [ref=f1e1443]:
+            - generic [ref=f1e1445]:
+              - generic [ref=f1e1446]:
+                - generic [ref=f1e1447]: Standardized
+                - generic [ref=f1e1448]: 20 days left
+              - heading "Score a quiet reveal" [level=3] [ref=f1e1449]
+              - generic [ref=f1e1450]: NAM Network demo · Music composition
+              - paragraph [ref=f1e1451]: Compose a 35-second cue for a fictional dialogue scene, leaving space for speech and a final reveal.
+              - generic [ref=f1e1452]:
+                - generic [ref=f1e1453]: 3 source files
+                - generic [ref=f1e1454]: ·
+                - generic [ref=f1e1455]: 6 demo submissions
+              - button "Open challenge" [ref=f1e1456] [cursor=pointer]

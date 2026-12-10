@@ -1,0 +1,111 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - button "MO Monarch Creator account" [ref=f1e581] [cursor=pointer]:
+        - generic [ref=f1e332]: MO
+        - generic [ref=f1e333]:
+          - strong [ref=f1e334]: Monarch
+          - generic [ref=f1e335]: Creator account
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "Creator profile" [level=1] [ref=f1e654]
+          - generic [ref=f1e342]: Creator account view
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e655]:
+        - generic [ref=f1e658]:
+          - generic [ref=f1e659]: MO
+          - generic [ref=f1e660]:
+            - generic [ref=f1e661]:
+              - generic [ref=f1e662]:
+                - heading "Monarch" [level=2] [ref=f1e663]
+                - generic [ref=f1e664]: Illustrative
+              - generic [ref=f1e665]: "@monarch · Twitch · YouTube · TikTok"
+            - link "Contact creator" [ref=f1e666] [cursor=pointer]:
+              - /url: "#/app/messages"
+        - generic [ref=f1e669]:
+          - generic [ref=f1e670]:
+            - generic [ref=f1e671]:
+              - heading "About" [level=3] [ref=f1e672]
+              - paragraph [ref=f1e673]: Illustrative creator profile for the NAM Network classroom demonstration. Replace this biography, content examples, and links with approved information before public use.
+              - generic [ref=f1e674]:
+                - generic [ref=f1e675]: Gaming
+                - generic [ref=f1e676]: Live entertainment
+            - generic [ref=f1e677]:
+              - generic [ref=f1e678]:
+                - heading "Example content" [level=3] [ref=f1e679]
+                - generic [ref=f1e680]: Replaceable placeholders
+              - generic [ref=f1e681]:
+                - generic [ref=f1e682]: Approved content slot 01
+                - generic [ref=f1e687]: Approved content slot 02
+            - generic [ref=f1e692]:
+              - heading "Open opportunities" [level=3] [ref=f1e693]
+              - article [ref=f1e694]:
+                - generic [ref=f1e695]:
+                  - generic [ref=f1e696]:
+                    - generic [ref=f1e697]: Paid opportunity
+                    - generic [ref=f1e698]: Recurring
+                  - button "Save opportunity" [ref=f1e699] [cursor=pointer]
+                - heading "Short-form video editor" [level=3] [ref=f1e702]
+                - generic [ref=f1e703]: Monarch
+                - paragraph [ref=f1e704]: Shape livestream moments into focused vertical stories with readable captions and clean pacing.
+                - generic [ref=f1e705]:
+                  - generic [ref=f1e706]: "Illustrative range: $250–$400 per 3-video package"
+                  - generic [ref=f1e707]: ·
+                  - generic [ref=f1e708]: Remote
+                  - generic [ref=f1e709]: ·
+                  - generic [ref=f1e710]: 2 days ago
+                - generic [ref=f1e711]:
+                  - link "View opportunity" [ref=f1e712] [cursor=pointer]:
+                    - /url: "#/app/opportunities"
+                  - generic [ref=f1e713]: Student-friendly
+          - complementary [ref=f1e714]:
+            - generic [ref=f1e715]:
+              - heading "Current team" [level=3] [ref=f1e716]
+              - generic [ref=f1e717]: Community moderator
+            - generic [ref=f1e718]:
+              - heading "Collaboration preferences" [level=3] [ref=f1e719]
+              - generic [ref=f1e720]: Long-term creative relationships
+              - generic [ref=f1e723]: Remote collaboration
+              - generic [ref=f1e726]: Clear feedback cycles

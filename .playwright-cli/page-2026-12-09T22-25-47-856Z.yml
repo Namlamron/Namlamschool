@@ -1,0 +1,222 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f1e248]:
+    - complementary "Platform navigation" [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - link "NAM Network home" [ref=f1e251] [cursor=pointer]:
+          - /url: "#/"
+          - text: "N"
+        - generic [ref=f1e252]:
+          - strong [ref=f1e253]: NAM Network
+          - generic [ref=f1e254]: Pitch demonstration
+        - button "Close navigation" [ref=f1e255] [cursor=pointer]
+      - navigation [ref=f1e259]:
+        - link "Discover" [ref=f1e260] [cursor=pointer]:
+          - /url: "#/app"
+        - link "Find talent" [ref=f1e265] [cursor=pointer]:
+          - /url: "#/app/talent"
+        - link "Creators" [ref=f1e270] [cursor=pointer]:
+          - /url: "#/app/creators"
+        - link "Opportunities" [ref=f1e277] [cursor=pointer]:
+          - /url: "#/app/opportunities"
+        - link "Student network" [active] [ref=f1e283] [cursor=pointer]:
+          - /url: "#/app/students"
+        - link "Challenges" [ref=f1e288] [cursor=pointer]:
+          - /url: "#/app/challenges"
+        - link "Sponsorships" [ref=f1e296] [cursor=pointer]:
+          - /url: "#/app/sponsors"
+        - link "Messages" [ref=f1e303] [cursor=pointer]:
+          - /url: "#/app/messages"
+      - navigation [ref=f1e307]:
+        - link "Membership" [ref=f1e308] [cursor=pointer]:
+          - /url: "#/app/membership"
+        - link "My workspace" [ref=f1e314] [cursor=pointer]:
+          - /url: "#/app/dashboard"
+        - link "Settings" [ref=f1e321] [cursor=pointer]:
+          - /url: "#/app/settings"
+      - button "Reset demo" [ref=f1e326] [cursor=pointer]
+      - button "AC Avery Chen University student" [ref=f1e1181] [cursor=pointer]:
+        - generic [ref=f1e332]: AC
+        - generic [ref=f1e333]:
+          - strong [ref=f1e334]: Avery Chen
+          - generic [ref=f1e335]: University student
+    - main [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "Student network" [level=1] [ref=f1e1182]
+          - generic [ref=f1e342]: University student view
+        - generic [ref=f1e343]:
+          - button "Notifications" [ref=f1e344] [cursor=pointer]
+          - link "Explore work" [ref=f1e348] [cursor=pointer]:
+            - /url: "#/app/opportunities"
+      - generic [ref=f1e352]:
+        - strong [ref=f1e353]: "Classroom demo:"
+        - text: profiles, opportunities, sponsors, pricing, and institutional references are fictional or illustrative unless explicitly replaced with approved data.
+      - generic [ref=f1e1183]:
+        - generic [ref=f1e1185]:
+          - heading "Student network" [level=2] [ref=f1e1186]
+          - paragraph [ref=f1e1187]: A creator-economy career layer for students, emerging talent, campus communities, and portfolio-building practice.
+        - generic [ref=f1e1191]:
+          - strong [ref=f1e1192]: "Hypothetical example:"
+          - text: San Francisco State University appears below only to demonstrate a potential future university page. NAM Network does not claim an endorsement, partnership, official campus community, or existing program.
+        - generic [ref=f1e1195]:
+          - generic [ref=f1e1196]: SF
+          - generic [ref=f1e1197]:
+            - generic [ref=f1e1198]:
+              - heading "San Francisco State University" [level=2] [ref=f1e1199]
+              - generic [ref=f1e1200]: Hypothetical future university profile · San Francisco, CA
+            - generic [ref=f1e1201]: Illustrative only
+        - generic [ref=f1e1202]:
+          - generic [ref=f1e1203]:
+            - generic [ref=f1e1204]:
+              - generic [ref=f1e1205]:
+                - heading "Student-friendly opportunities" [level=3] [ref=f1e1206]
+                - generic [ref=f1e1207]: 5 open
+              - generic [ref=f1e1208]:
+                - article [ref=f1e1209]:
+                  - generic [ref=f1e1210]:
+                    - generic [ref=f1e1211]:
+                      - generic [ref=f1e1212]: Paid opportunity
+                      - generic [ref=f1e1213]: Recurring
+                    - button "Save opportunity" [ref=f1e1214] [cursor=pointer]
+                  - heading "Short-form video editor" [level=3] [ref=f1e1217]
+                  - generic [ref=f1e1218]: Monarch
+                  - paragraph [ref=f1e1219]: Shape livestream moments into focused vertical stories with readable captions and clean pacing.
+                  - generic [ref=f1e1220]:
+                    - generic [ref=f1e1221]: "Illustrative range: $250–$400 per 3-video package"
+                    - generic [ref=f1e1222]: ·
+                    - generic [ref=f1e1223]: Remote
+                    - generic [ref=f1e1224]: ·
+                    - generic [ref=f1e1225]: 2 days ago
+                  - generic [ref=f1e1226]:
+                    - link "View opportunity" [ref=f1e1227] [cursor=pointer]:
+                      - /url: "#/app/opportunities"
+                    - generic [ref=f1e1228]: Student-friendly
+                - article [ref=f1e1229]:
+                  - generic [ref=f1e1230]:
+                    - generic [ref=f1e1231]:
+                      - generic [ref=f1e1232]: Paid opportunity
+                      - generic [ref=f1e1233]: One-time
+                    - button "Save opportunity" [ref=f1e1234] [cursor=pointer]
+                  - heading "Live-session cover artist" [level=3] [ref=f1e1237]
+                  - generic [ref=f1e1238]: Cassia Live
+                  - paragraph [ref=f1e1239]: Develop a small set of illustrated covers for an independent live-session series.
+                  - generic [ref=f1e1240]:
+                    - generic [ref=f1e1241]: "Illustrative budget: $600 for four covers"
+                    - generic [ref=f1e1242]: ·
+                    - generic [ref=f1e1243]: Hybrid
+                    - generic [ref=f1e1244]: ·
+                    - generic [ref=f1e1245]: Yesterday
+                  - generic [ref=f1e1246]:
+                    - link "View opportunity" [ref=f1e1247] [cursor=pointer]:
+                      - /url: "#/app/opportunities"
+                    - generic [ref=f1e1248]: Student-friendly
+                - article [ref=f1e1249]:
+                  - generic [ref=f1e1250]:
+                    - generic [ref=f1e1251]:
+                      - generic [ref=f1e1252]: Paid opportunity
+                      - generic [ref=f1e1253]: Long-term
+                    - button "Save opportunity" [ref=f1e1254] [cursor=pointer]
+                  - heading "Theme composer for new campaign" [level=3] [ref=f1e1257]
+                  - generic [ref=f1e1258]: Northstar Table
+                  - paragraph [ref=f1e1259]: Compose a flexible opening theme and short scene motifs for a fictional actual-play season.
+                  - generic [ref=f1e1260]:
+                    - generic [ref=f1e1261]: Negotiated per cue; paid test brief
+                    - generic [ref=f1e1262]: ·
+                    - generic [ref=f1e1263]: Remote
+                    - generic [ref=f1e1264]: ·
+                    - generic [ref=f1e1265]: 4 days ago
+                  - generic [ref=f1e1266]:
+                    - link "View opportunity" [ref=f1e1267] [cursor=pointer]:
+                      - /url: "#/app/opportunities"
+                    - generic [ref=f1e1268]: Student-friendly
+                - article [ref=f1e1269]:
+                  - generic [ref=f1e1270]:
+                    - generic [ref=f1e1271]:
+                      - generic [ref=f1e1272]: Unpaid collaboration
+                      - generic [ref=f1e1273]: Collaboration
+                    - button "Save opportunity" [ref=f1e1274] [cursor=pointer]
+                  - heading "Student production circle" [level=3] [ref=f1e1277]
+                  - generic [ref=f1e1278]: Campus Creators SF
+                  - paragraph [ref=f1e1279]: Meet other students to trade feedback, build portfolio pieces, and form small production teams.
+                  - generic [ref=f1e1280]:
+                    - generic [ref=f1e1281]: Unpaid peer collaboration; scope and credit agreed before work begins
+                    - generic [ref=f1e1282]: ·
+                    - generic [ref=f1e1283]: Local
+                    - generic [ref=f1e1284]: ·
+                    - generic [ref=f1e1285]: This week
+                  - generic [ref=f1e1286]:
+                    - link "View opportunity" [ref=f1e1287] [cursor=pointer]:
+                      - /url: "#/app/opportunities"
+                    - generic [ref=f1e1288]: Student-friendly
+                - article [ref=f1e1289]:
+                  - generic [ref=f1e1290]:
+                    - generic [ref=f1e1291]:
+                      - generic [ref=f1e1292]: Paid opportunity
+                      - generic [ref=f1e1293]: Internship
+                    - button "Save opportunity" [ref=f1e1294] [cursor=pointer]
+                  - heading "Editorial research internship" [level=3] [ref=f1e1297]
+                  - generic [ref=f1e1298]: Atlas Kim
+                  - paragraph [ref=f1e1299]: Support source gathering and visual research for a fictional educational channel.
+                  - generic [ref=f1e1300]:
+                    - generic [ref=f1e1301]: "Illustrative: $22/hour, 8 hours/week"
+                    - generic [ref=f1e1302]: ·
+                    - generic [ref=f1e1303]: Remote
+                    - generic [ref=f1e1304]: ·
+                    - generic [ref=f1e1305]: 3 days ago
+                  - generic [ref=f1e1306]:
+                    - link "View opportunity" [ref=f1e1307] [cursor=pointer]:
+                      - /url: "#/app/opportunities"
+                    - generic [ref=f1e1308]: Student-friendly
+            - generic [ref=f1e1309]:
+              - generic [ref=f1e1310]:
+                - heading "Emerging talent" [level=3] [ref=f1e1311]
+                - link "View all students" [ref=f1e1312] [cursor=pointer]:
+                  - /url: "#/app/talent"
+              - generic [ref=f1e1313]:
+                - article [ref=f1e1314]:
+                  - generic [ref=f1e1315]:
+                    - generic [ref=f1e1316]: DR
+                    - generic [ref=f1e1317]:
+                      - heading "Devon Rivera" [level=3] [ref=f1e1318]
+                      - generic [ref=f1e1319]: Thumbnail artist · Emerging
+                  - paragraph [ref=f1e1320]: SFSU design student exploring story-first thumbnails and expressive illustration for gaming channels.
+                  - generic [ref=f1e1321]:
+                    - generic [ref=f1e1322]: Thumbnail design
+                    - generic [ref=f1e1323]: Illustration
+                    - generic [ref=f1e1324]: Brand systems
+                  - generic [ref=f1e1325]:
+                    - generic [ref=f1e1326]: Hybrid · Available
+                    - link "View profile" [ref=f1e1331] [cursor=pointer]:
+                      - /url: "#/app/talent/devon-rivera"
+                - article [ref=f1e1332]:
+                  - generic [ref=f1e1333]:
+                    - generic [ref=f1e1334]: NC
+                    - generic [ref=f1e1335]:
+                      - heading "Nora Chen" [level=3] [ref=f1e1336]
+                      - generic [ref=f1e1337]: Writer · Emerging
+                  - paragraph [ref=f1e1338]: Student writer developing concise scripts and research packages for educational and culture-focused video.
+                  - generic [ref=f1e1339]:
+                    - generic [ref=f1e1340]: Scriptwriting
+                    - generic [ref=f1e1341]: Research
+                    - generic [ref=f1e1342]: Story editing
+                  - generic [ref=f1e1343]:
+                    - generic [ref=f1e1344]: Local · Available
+                    - link "View profile" [ref=f1e1349] [cursor=pointer]:
+                      - /url: "#/app/talent/nora-chen"
+          - complementary [ref=f1e1350]:
+            - generic [ref=f1e1351]:
+              - heading "Campus creative circle" [level=3] [ref=f1e1355]
+              - paragraph [ref=f1e1356]: A potential space for peer feedback, project teams, and campus-specific events. This community is a demo concept.
+              - button "Preview community" [ref=f1e1357] [cursor=pointer]
+            - generic [ref=f1e1358]:
+              - heading "Build proof, not fake experience" [level=3] [ref=f1e1361]
+              - paragraph [ref=f1e1362]: Challenges provide equal source material and let a reviewer see choices, process, and craft.
+              - link "Try a challenge" [ref=f1e1363] [cursor=pointer]:
+                - /url: "#/app/challenges"
+            - generic [ref=f1e1364]:
+              - heading "Portfolio resources" [level=3] [ref=f1e1365]
+              - generic [ref=f1e1366]: Writing a useful project note
+              - generic [ref=f1e1370]: Showing process without client work
+              - generic [ref=f1e1374]: Setting fair early-career rates

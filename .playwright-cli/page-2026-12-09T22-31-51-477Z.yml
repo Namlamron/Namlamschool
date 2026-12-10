@@ -1,0 +1,215 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f2e641]:
+    - banner [ref=f2e642]:
+      - navigation "Public navigation" [ref=f2e643]:
+        - link "N NAM Network School business pitch" [ref=f2e644] [cursor=pointer]:
+          - /url: "#/"
+          - generic [ref=f2e645]: "N"
+          - generic [ref=f2e646]:
+            - strong [ref=f2e647]: NAM Network
+            - text: School business pitch
+        - generic [ref=f2e648]:
+          - link "How it works" [ref=f2e649] [cursor=pointer]:
+            - /url: "#how"
+          - link "For students" [ref=f2e650] [cursor=pointer]:
+            - /url: "#students"
+          - link "Membership" [ref=f2e651] [cursor=pointer]:
+            - /url: "#membership"
+          - link "Enter live demo" [ref=f2e652] [cursor=pointer]:
+            - /url: "#/app"
+    - main [ref=f2e655]:
+      - generic [ref=f2e656]:
+        - generic [ref=f2e657]:
+          - generic [ref=f2e658]: Creative careers are built together.
+          - heading "Find the people behind your next great idea." [level=1] [ref=f2e663]
+          - paragraph [ref=f2e664]: NAM Network is where creators find editors, artists, writers, musicians, and the many other professionals who make online content possible—and where emerging talent gets a fair chance to be seen.
+          - generic [ref=f2e665]:
+            - link "Explore the interactive demo" [ref=f2e666] [cursor=pointer]:
+              - /url: "#/app"
+            - link "See how it works" [ref=f2e669] [cursor=pointer]:
+              - /url: "#how"
+          - paragraph [ref=f2e672]: A functional classroom demonstration. All marketplace data is fictional or illustrative.
+        - generic "A visual studio wall connecting a creator brief with creative talent" [ref=f2e673]:
+          - article [ref=f2e676]:
+            - generic [ref=f2e678]:
+              - generic [ref=f2e679]: MO
+              - generic [ref=f2e680]:
+                - strong [ref=f2e681]: Monarch
+                - generic [ref=f2e682]: Creator · illustrative
+            - paragraph [ref=f2e683]: Looking for a long-term editing partner who understands the voice of the channel.
+          - article [ref=f2e684]:
+            - generic [ref=f2e686]: Paid recurring brief
+            - heading "Short-form video editor" [level=3] [ref=f2e687]
+            - paragraph [ref=f2e688]: Three vertical edits per package · Remote · Portfolio or challenge accepted
+            - generic [ref=f2e689]: "Illustrative: $250–$400 / package"
+          - article [ref=f2e690]:
+            - generic [ref=f2e692]:
+              - generic [ref=f2e693]: RB
+              - generic [ref=f2e694]:
+                - strong [ref=f2e695]: Rich Benz
+                - generic [ref=f2e696]: Video editor
+            - generic [ref=f2e697]:
+              - generic [ref=f2e698]: Story pacing
+              - generic [ref=f2e699]: Captions
+          - generic [ref=f2e700]: A working relationship, not a bidding war.
+      - generic [ref=f2e701]:
+        - generic [ref=f2e702]:
+          - heading "Every channel is a creative team—even before it feels like one." [level=2] [ref=f2e703]
+          - paragraph [ref=f2e704]: Online work spans more disciplines than any one creator can master. NAM makes those roles visible and gives each person space to show how they think, not only what they have shipped.
+        - generic [ref=f2e705]:
+          - article [ref=f2e706]:
+            - generic [ref=f2e707]:
+              - heading "Build a real creative team" [level=3] [ref=f2e713]
+              - paragraph [ref=f2e714]: Find a one-time collaborator, a recurring freelancer, or someone who can grow with the channel.
+            - link "Browse creative professionals" [ref=f2e715] [cursor=pointer]:
+              - /url: "#/app/talent"
+          - article [ref=f2e716]:
+            - generic [ref=f2e717]:
+              - heading "Work with context" [level=3] [ref=f2e722]
+              - paragraph [ref=f2e723]: Briefs show expectations, compensation, skills, and whether the relationship is paid or collaborative.
+            - link "See open work" [ref=f2e724] [cursor=pointer]:
+              - /url: "#/app/opportunities"
+          - article [ref=f2e725]:
+            - generic [ref=f2e726]:
+              - heading "Start before the résumé" [level=3] [ref=f2e730]
+              - paragraph [ref=f2e731]: Students and emerging talent can use standardized challenges to make skill visible without invented experience.
+            - link "Explore challenges" [ref=f2e732] [cursor=pointer]:
+              - /url: "#/app/challenges"
+      - generic [ref=f2e733]:
+        - generic [ref=f2e734]:
+          - heading "Open work, written like a professional relationship." [level=2] [ref=f2e735]
+          - paragraph [ref=f2e736]: Compensation appears alongside expectations. Unpaid collaboration is labeled plainly, never mixed into paid work.
+        - generic [ref=f2e737]:
+          - generic [ref=f2e738]:
+            - generic [ref=f2e739]:
+              - strong [ref=f2e740]: Short-form video editor
+              - generic [ref=f2e741]: Monarch
+            - generic [ref=f2e742]: Recurring
+            - generic [ref=f2e743]: Paid
+            - link "View brief" [ref=f2e745] [cursor=pointer]:
+              - /url: "#/app/opportunities"
+          - generic [ref=f2e746]:
+            - generic [ref=f2e747]:
+              - strong [ref=f2e748]: Motion designer for explainer series
+              - generic [ref=f2e749]: Atlas Kim
+            - generic [ref=f2e750]: One-time
+            - generic [ref=f2e751]: Paid
+            - link "View brief" [ref=f2e753] [cursor=pointer]:
+              - /url: "#/app/opportunities"
+          - generic [ref=f2e754]:
+            - generic [ref=f2e755]:
+              - strong [ref=f2e756]: Live-session cover artist
+              - generic [ref=f2e757]: Cassia Live
+            - generic [ref=f2e758]: One-time
+            - generic [ref=f2e759]: Paid
+            - link "View brief" [ref=f2e761] [cursor=pointer]:
+              - /url: "#/app/opportunities"
+      - generic [ref=f2e762]:
+        - generic [ref=f2e763]:
+          - heading "Talent is more than a job title." [level=2] [ref=f2e764]
+          - paragraph [ref=f2e765]: Portfolios, tools, availability, working preferences, and challenges help collaborators find a good fit—not simply the lowest rate.
+        - generic [ref=f2e766]:
+          - article [ref=f2e767]:
+            - generic [ref=f2e768]: RB
+            - generic [ref=f2e769]:
+              - generic [ref=f2e770]: Video editor
+              - heading "Rich Benz" [level=3] [ref=f2e771]
+              - generic [ref=f2e772]:
+                - generic [ref=f2e773]: Short-form editing
+                - generic [ref=f2e774]: Story pacing
+            - link "View portfolio" [ref=f2e775] [cursor=pointer]:
+              - /url: "#/app/talent/rich-benz"
+          - article [ref=f2e776]:
+            - generic [ref=f2e777]: MP
+            - generic [ref=f2e778]:
+              - generic [ref=f2e779]: Animator
+              - heading "Mina Park" [level=3] [ref=f2e780]
+              - generic [ref=f2e781]:
+                - generic [ref=f2e782]: 2D animation
+                - generic [ref=f2e783]: Motion graphics
+            - link "View portfolio" [ref=f2e784] [cursor=pointer]:
+              - /url: "#/app/talent/mina-park"
+          - article [ref=f2e785]:
+            - generic [ref=f2e786]: DR
+            - generic [ref=f2e787]:
+              - generic [ref=f2e788]: Thumbnail artist
+              - heading "Devon Rivera" [level=3] [ref=f2e789]
+              - generic [ref=f2e790]:
+                - generic [ref=f2e791]: Thumbnail design
+                - generic [ref=f2e792]: Illustration
+            - link "View portfolio" [ref=f2e793] [cursor=pointer]:
+              - /url: "#/app/talent/devon-rivera"
+      - generic [ref=f2e794]:
+        - generic [ref=f2e795]:
+          - heading "From need to working relationship." [level=2] [ref=f2e796]
+          - paragraph [ref=f2e797]: NAM supports discovery and conversation. People still set their own rates, terms, and payment arrangements.
+        - generic [ref=f2e798]:
+          - article [ref=f2e799]:
+            - generic [ref=f2e800]: "01"
+            - heading "Show the work clearly" [level=3] [ref=f2e801]
+            - paragraph [ref=f2e802]: Creators post scoped opportunities. Professionals build portfolios around skills, process, and availability.
+          - article [ref=f2e803]:
+            - generic [ref=f2e804]: "02"
+            - heading "Discover mutual fit" [level=3] [ref=f2e805]
+            - paragraph [ref=f2e806]: Search by discipline, software, experience, work type, student status, and collaboration style.
+          - article [ref=f2e807]:
+            - generic [ref=f2e808]: "03"
+            - heading "Build independently" [level=3] [ref=f2e809]
+            - paragraph [ref=f2e810]: Message, apply, and form a team. NAM takes no percentage from the work people do together.
+      - generic [ref=f2e812]:
+        - generic [ref=f2e813]:
+          - heading "A bridge from campus craft to creative careers." [level=2] [ref=f2e817]
+          - paragraph [ref=f2e818]: "The long-term vision is a university network for creator-economy work: student-friendly briefs, portfolio challenges, campus communities, and emerging-talent discovery."
+          - link "Open student network" [ref=f2e819] [cursor=pointer]:
+            - /url: "#/app/students"
+        - generic [ref=f2e820]:
+          - generic [ref=f2e821]: Hypothetical university example
+          - heading "San Francisco State University" [level=3] [ref=f2e822]
+          - paragraph [ref=f2e823]: Shown only to illustrate how a future campus page could surface creative programs, student portfolios, and opportunities. This demo does not claim an endorsement, partnership, or official SFSU program.
+          - generic [ref=f2e824]: "Potential path: campus communities → portfolio building → paid creative opportunities"
+      - generic [ref=f2e826]:
+        - generic [ref=f2e827]:
+          - heading "Membership funds the network. Your work stays yours." [level=2] [ref=f2e833]
+          - paragraph [ref=f2e834]: An affordable subscription supports professional discovery, opportunities, portfolios, and collaboration tools. Example pricing in this demo is illustrative—not a finalized price.
+          - link "View the membership model" [ref=f2e835] [cursor=pointer]:
+            - /url: "#/app/membership"
+        - generic [ref=f2e836]:
+          - generic [ref=f2e840]:
+            - strong [ref=f2e841]: No commission on creative work
+            - text: NAM does not take a percentage of project payments.
+          - generic [ref=f2e846]:
+            - strong [ref=f2e847]: Independent terms and payment
+            - text: Collaborators negotiate rates and arrange payment directly.
+          - generic [ref=f2e854]:
+            - strong [ref=f2e855]: Built for lasting teams
+            - text: One-time work can become a sustainable working relationship.
+      - generic [ref=f2e856]:
+        - generic [ref=f2e857]:
+          - heading "A future worth building toward." [level=2] [ref=f2e858]
+          - paragraph [ref=f2e859]: These are potential initiatives—not existing programs or funded commitments.
+        - generic [ref=f2e860]:
+          - generic [ref=f2e861]:
+            - generic [ref=f2e862]: Future 1
+            - heading "University partnerships" [level=3] [ref=f2e863]
+          - generic [ref=f2e864]:
+            - generic [ref=f2e865]: Future 2
+            - heading "Expanded creative career pathways" [level=3] [ref=f2e866]
+          - generic [ref=f2e867]:
+            - generic [ref=f2e868]: Future 3
+            - heading "Professional networking communities" [level=3] [ref=f2e869]
+          - generic [ref=f2e870]:
+            - generic [ref=f2e871]: Future 4
+            - heading "A fair-pay creator support fund" [level=3] [ref=f2e872]
+      - generic [ref=f2e873]:
+        - heading "See what NAM Network could become." [level=2] [ref=f2e874]
+        - paragraph [ref=f2e875]: Switch accounts, browse work, open portfolios, send a message, and reset it all before class.
+        - link "Enter the interactive demo" [ref=f2e876] [cursor=pointer]:
+          - /url: "#/app"
+    - contentinfo [ref=f2e879]:
+      - generic [ref=f2e880]:
+        - generic [ref=f2e881]:
+          - strong [ref=f2e882]: NAM Network
+          - generic [ref=f2e883]: University entrepreneurship classroom demonstration
+        - generic [ref=f2e884]: No displayed university, sponsor, opportunity, statistic, portfolio item, or partnership should be treated as a real-world claim unless replaced with reviewed, approved information.
